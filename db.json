@@ -1,0 +1,8 @@
+{
+  "profile": {
+    "username": "kokobhaile",
+    "email": "kokob@example.com",
+    "bio": "Student building a profile form with React Hook Form and TanStack Query.",
+    "notifications": true
+  }
+}
